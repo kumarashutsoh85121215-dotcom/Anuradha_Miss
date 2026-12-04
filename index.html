@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Anuradha Ma'am! 🌸🧬</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fx-canvas"></canvas>
+
+  <header class="top-bar">
+    <div class="brand">🧬 Reverse Bio &amp; B-Day Lab</div>
+    <nav class="nav-pills" aria-label="Sections">
+      <button class="nav-btn active" data-target="maam-front-sec">🌸 Ma'am Front</button>
+      <button class="nav-btn" data-target="wish-sec">🎂 Birthday Wish</button>
+      <button class="nav-btn" data-target="reverse-sec">⏪ Reverse Bio Run</button>
+      <button class="nav-btn" data-target="squad-sec">📸 The 4-Frame Wall</button>
+      <button class="nav-btn" data-target="late-sec">⏳ Late Pass</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- FRONT DEDICATED PAGE FOR ANURADHA MA'AM -->
+    <section id="maam-front-sec" class="panel active">
+      <div class="maam-hero">
+        <div class="maam-photo-box">
+          <img src="images/anuradha-maam.jpeg" alt="Anuradha Ma'am" />
+        </div>
+
+        <div class="maam-intro">
+          <div class="tag-row">
+            <span class="pill pill-pink">🌸 Dedicated Spotlight</span>
+            <span class="pill pill-navy">🧬 Biology Ma'am</span>
+          </div>
+          <h1>Happy Birthday, Anuradha Ma'am!</h1>
+          <p class="lead">
+            A special front stage just for you—play your music track below, send a cheer, or jump into any section.... HBD maaaaaa'am!
+          </p>
+
+          <audio id="maam-music" src="audio/maam-music.mp3" preload="metadata" loop></audio>
+
+          <div class="play-zone">
+            <button id="maam-play-btn" class="btn btn-pink">▶ Play Ma'am's Music</button>
+            <button id="maam-pause-btn" class="btn btn-navy">⏸ Pause Music</button>
+            <button id="maam-cheer-btn" class="btn btn-soft">💐 Send Birthday Cheer</button>
+          </div>
+          <div id="maam-front-toast" class="toast-msg" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: PLAYFUL BIRTHDAY WISH -->
+    <section id="wish-sec" class="panel">
+      <div class="tag-row">
+        <span class="pill pill-pink">🌸 Pink &amp; Playful</span>
+        <span class="pill pill-navy">⚡ Bio Squad Edition</span>
+      </div>
+
+      <h1>Happy Birthday, Anuradha Ma'am! 🎉</h1>
+      <p class="lead">
+        Starting our wish right from the climax—because you already know how we like things in reverse!
+      </p>
+
+      <div class="story-card">
+        <p>
+          <strong>Plot twist:</strong> Normally people save the biggest cheer for the very end. Today we are
+          flipping the syllabus backward—from full marks and big smiles all the way back to Day 1 of learning
+          Biology with you <strong>Anuradha Ma'am</strong>!
+        </p>
+        <p>
+          Thank you for turning tricky chapters into lively class moments, keeping us on our toes, and making
+          every session unforgettable. Wishing you a joyful, energetic, and wonderful year ahead!
+        </p>
+      </div>
+
+      <div class="play-zone">
+        <button id="confetti-pop-btn" class="btn btn-pink">🎊 Pop Celebration Sparkles</button>
+        <button id="chime-btn" class="btn btn-navy">🎶 Play Cheerful Chime</button>
+        <button id="cheers-btn" class="btn btn-soft">🥂 Send Happy Cheers</button>
+      </div>
+      <div id="cheers-banner" class="toast-msg" aria-live="polite"></div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE REVERSE BIO REVISION -->
+    <section id="reverse-sec" class="panel">
+      <div class="tag-row">
+        <span class="pill pill-navy">⏪ Backwards Mode</span>
+        <span class="pill pill-pink">🧬 Life Processes</span>
+      </div>
+
+      <h1>Reverse Bio Warm-Up</h1>
+      <p class="lead">
+        Just like revising from the end instead of the last line—step backward through the chain and tap each stop!
+      </p>
+
+      <div class="reverse-track" id="reverse-track">
+        <button class="step-card" data-step="End → Excretion &amp; Removal">
+          <span class="step-num">STEP 1 (THE END)</span>
+          <h3>Waste Cleared Out</h3>
+          <p>Starting from the finish line—tap to rewind one link back.</p>
+        </button>
+
+        <button class="step-card" data-step="Rewind → Cellular Respiration &amp; ATP">
+          <span class="step-num">STEP 2 (REWIND)</span>
+          <h3>Energy Released</h3>
+          <p>Breaking down fuel inside cells to power the day.</p>
+        </button>
+
+        <button class="step-card" data-step="Rewind → Transport &amp; Circulation">
+          <span class="step-num">STEP 3 (REWIND)</span>
+          <h3>Delivery Express</h3>
+          <p>Moving nutrients and gases right where they are needed.</p>
+        </button>
+
+        <button class="step-card" data-step="Start → Nutrition &amp; Intake">
+          <span class="step-num">STEP 4 (THE START)</span>
+          <h3>Where It Begins</h3>
+          <p>Back to square one—and right back to a huge birthday cheer!</p>
+        </button>
+      </div>
+
+      <div id="reverse-readout" class="toast-msg" aria-live="polite"></div>
+    </section>
+
+    <!-- SECTION 3: 4-PHOTO PORTFOLIO -->
+    <section id="squad-sec" class="panel">
+      <div class="tag-row">
+        <span class="pill pill-pink">📸 4 Photo Spots</span>
+        <span class="pill pill-navy">✨ Ma'am + 3 of Us</span>
+      </div>
+
+      <h1>Anuradha Ma'am &amp; The Crew</h1>
+      <p class="lead">Tap any card to give a playful salute and sound pop.</p>
+
+      <div class="grid-4">
+        <article class="portrait-card featured" data-person="Anuradha Ma'am">
+          <div class="img-frame">
+            <img src="images/anuradha-maam.jpeg" alt="Anuradha Ma'am" />
+          </div>
+          <h2>Anuradha Ma'am</h2>
+          <p class="role">Biology Mentor &amp; Birthday Star</p>
+        </article>
+
+        <article class="portrait-card" data-person="Ashutosh Kumar">
+          <div class="img-frame">
+            <img src="images/ashutosh.jpeg" alt="Ashutosh Kumar" />
+          </div>
+          <h2>Ashutosh Kumar</h2>
+          <p class="role">Rewinding Chapters</p>
+        </article>
+
+        <article class="portrait-card" data-person="Ayush">
+          <div class="img-frame">
+            <img src="images/ayush.jpeg" alt="Ayush" />
+          </div>
+          <h2>Ayush</h2>
+          <p class="role">Squad Member</p>
+        </article>
+
+        <article class="portrait-card" data-person="Umang">
+          <div class="img-frame">
+            <img src="images/umang.jpeg" alt="Umang" />
+          </div>
+          <h2>Umang</h2>
+          <p class="role">Squad Member</p>
+        </article>
+      </div>
+
+      <div id="squad-toast" class="toast-msg" aria-live="polite"></div>
+    </section>
+
+    <!-- SECTION 4: PLAYFUL LATE APOLOGY -->
+    <section id="late-sec" class="panel">
+      <div class="tag-row">
+        <span class="pill pill-pink">🎀 Belated Note</span>
+        <span class="pill pill-navy">😄 No Pressure</span>
+      </div>
+
+      <h1>Fashionably Late to the Party!</h1>
+      <p class="lead">
+        Consider this a belated birthday greeting with zero homework attached.
+      </p>
+
+      <div class="story-card">
+        <p>
+          Sorry for being late with this wish, Ma'am! We took a scenic detour (and a few extra code tweaks)
+          before launching this page. Tap below if the belated wish passes inspection!
+        </p>
+      </div>
+
+      <div class="play-zone">
+        <button id="pardon-btn" class="btn btn-pink">🌸 Belated Wish Approved!</button>
+        <button id="encore-btn" class="btn btn-navy">🎈 One More Sparkle Burst</button>
+      </div>
+      <div id="late-toast" class="toast-msg" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
